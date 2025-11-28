@@ -1,0 +1,318 @@
+<resources>
+    <string name="app_name">Study Cat</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="first_fragment_label">Fragment 1</string>
+    <string name="second_fragment_label">Fragment 2</string>
+
+    <style name="CalendarDateText">
+        <item name="android:textColor">#212121</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="CalendarWeekDayText">
+        <item name="android:textColor">#757575</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <string name="menu_home">Trang chủ</string>
+    <string name="menu_reminder">Nhắc nhở</string>
+    <string name="menu_statistics">Thống kê</string>
+    <string name="menu_settings">Cài đặt</string>
+
+    <string name="btn_next">Tiếp</string>
+
+    <string name="btn_get_started">Bắt đầu</string>
+
+    <string name="title_calendar">📅 Lịch</string>
+    <string name="cat_image_desc">Mèo vui vẻ</string>
+    <string name="add_tag_title">THÊM TAG</string>
+    <string name="hint_tag_name">Nhập tên Tag</string>
+    <string name="add_task_title">THÊM TASK</string>
+    <string name="hint_task_name">Nhập tên task</string>
+    <string name="hint_select_tag">Chọn tag</string>
+    <string name="button_add_tag">+</string>
+
+    <string name="edit_avatar_button">Đổi ảnh đại diện</string>
+    <string name="username_label">Tên người dùng</string>
+    <string name="username_hint">Nhập tên mới</string>
+    <string name="email_label">Email</string>
+    <string name="email_hint">Nhập email</string>
+    <string name="task_name_default">Tên nhiệm vụ</string>
+    <string name="task_tag_default">Công việc</string>
+
+
+    <string name="welcome_back">Chào mừng trở lại</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="login">Đăng nhập</string>
+    <string name="no_account">Chưa có tài khoản?</string>
+    <string name="register_now">Đăng ký ngay</string>
+    <string name="create_new_account">Tạo tài khoản mới</string>
+
+    <string name="full_name">Họ và tên</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="register">Đăng ký</string>
+    <string name="have_account">Đã có tài khoản?</string>
+    <string name="login_now">Đăng nhập ngay</string>
+
+    <string name="reminder_title">NHẮC NHỞ</string>
+    <string name="note_hint">Nhập ghi chú...</string>
+    <string name="btn_set_reminder">BẬT THÔNG BÁO</string>
+    <!-- Hồ sơ -->
+    <string name="username_default">Tên người dùng</string>
+    <string name="task_count">✅ Hoàn thành: %1$d nhiệm vụ</string>
+    <string name="edit_profile">✏️ Chỉnh sửa hồ sơ</string>
+
+    <!-- Cài đặt -->
+    <string name="settings_title">⚙️ Cài đặt</string>
+    <string name="language_label">🌐 Ngôn ngữ</string>
+    <string name="notification_label">🔔 Thông báo</string>
+
+    <!-- Khác -->
+    <string name="other_title">📌 Khác</string>
+    <string name="about_app">ℹ️ Giới thiệu ứng dụng</string>
+    <string name="logout">🚪 Đăng xuất</string>
+
+
+    <string name="forgot_password_title">Quên mật khẩu</string>
+    <string name="hint_enter_email">Nhập email đã đăng ký</string>
+    <string name="btn_send_otp">Gửi mã OTP</string>
+
+    <string name="reset_password_title">Đặt lại mật khẩu</string>
+    <string name="hint_enter_otp">Nhập mã OTP</string>
+    <string name="hint_enter_new_password">Nhập mật khẩu mới</string>
+    <string name="hint_confirm_password">Xác nhận mật khẩu mới</string>
+    <string name="btn_confirm_reset">Xác nhận</string>
+    <string name="logo_desc">Biểu tượng</string>
+
+    <string name="task_list_title">📋 Danh sách nhiệm vụ</string>
+    <string name="view_calendar">Xem lịch</string>
+    <string name="tag_work">Công Việc</string>
+    <string name="tag_study">Học Tập</string>
+    <string name="add_tag">Thêm tag</string>
+    <string name="task_android_studio">Học Android Studio</string>
+    <string name="date_task_1">15/09/2025</string>
+    <string name="task_learn_english">Learn English</string>
+    <string name="date_task_2">16/09/2025</string>
+    <string name="task_learn_french">Học tiếng Pháp</string>
+    <string name="date_task_3">17/09/2025</string>
+    <string name="add_task">Thêm nhiệm vụ</string>
+
+    <string name="report_title">BÁO CÁO THỐNG KÊ</string>
+    <string name="overall_progress">Tiến độ hoàn thành</string>
+    <string name="percent_43">43%</string>
+    <string name="pie_chart">Biểu đồ tròn</string>
+    <string name="bar_chart">Biểu đồ cột</string>
+    <string name="search_task_hint">Tìm kiếm task...</string>
+
+    <string name="task_1_title">Task 1: Viết báo cáo</string>
+    <string name="task_2_title">Task 2: Chuẩn bị slide</string>
+    <string name="task_3_title">Task 3: Nộp báo cáo</string>
+
+    <string name="percent_100">100%</string>
+    <string name="percent_50">50%</string>
+    <string name="percent_0">0%</string>
+
+    <string name="status_early">Hoàn thành sớm</string>
+    <string name="status_on_time">Đúng tiến độ</string>
+    <string name="status_late">Trễ tiến độ</string>
+
+    <string name="onboarding_title_1">Chào mừng đến với Study Cat</string>
+    <string name="onboarding_desc_1">Mục tiêu của ứng dụng là giúp bạn lập kế hoạch và hoàn thành công việc hằng ngày của bạn.</string>
+
+    <string name="onboarding_title_2">Tổ chức công việc</string>
+    <string name="onboarding_desc_2">Tạo to-do list để theo dõi nhiệm vụ.</string>
+
+    <string name="onboarding_title_3">Theo dõi tiến độ</string>
+    <string name="onboarding_desc_3">Xem thống kê và báo cáo học tập.</string>
+
+
+    <string name="task_added">Đã thêm công việc!</string>
+    <string name="tag_added">Đã thêm nhãn!</string>
+    <string name="calendar">Lịch</string>
+
+
+    <!-- Nội dung xác nhận logout -->
+    <string name="confirm_logout">Bạn có chắc muốn đăng xuất không?</string>
+    <!-- Thông báo logout thành công -->
+    <string name="logged_out_success">Đăng xuất thành công!</string>
+
+    <string name="enter_tag_name">Vui lòng nhập tên thẻ trước khi thêm.</string>
+
+
+    <string name="app_name_alarm">Study Alarm</string>
+    <string name="note_text">⏰ Đến giờ học rồi!</string>
+    <string name="btn_stop_text">Tắt chuông</string>
+
+
+    <string name="calendar_title">📅 LỊCH HỌC</string>
+    <string name="cat_description">Mèo vui vẻ</string>
+
+
+    <string name="select_tag_color">Chọn màu tag</string>
+    <string name="more_colors">+</string>
+    <string name="selected_color">Màu đang chọn</string>
+    <string name="task_title">Tiêu đề công việc</string>
+    <string name="task_status">Trạng thái</string>
+    <string name="reminder_hint">Nhập nội dung nhắc nhở...</string>
+    <string name="save_reminder">Lưu nhắc nhở</string>
+    <string name="save">Lưu </string>
+    <string name="period_day">Ngày</string>
+    <string name="period_week">Tuần</string>
+    <string name="period_month">Tháng</string>
+    <string name="period_all">Tất cả</string>
+    <string name="select_date">Nhấn để chọn ngày</string>
+    <string name="percent_default">0%%</string>
+    <string name="search_hint">Tìm công việc...</string>
+    <string name="empty_tasks">Không có công việc nào</string>
+
+    <string name="congrats_title">🎉 Chúc mừng! 🎉\nMèo đã hoàn thành nhiệm vụ!</string>
+    <string name="congrats_subtitle">Giỏi lắm, bạn đang tiến bộ mỗi ngày 😺</string>
+    <string name="cat_happy_desc">Mèo vui vẻ</string>
+
+
+    <!-- General -->
+    <string name="add">Thêm</string>
+    <string name="cancel">Hủy</string>
+    <string name="ok">OK</string>
+    <string name="delete">Xóa</string>
+
+    <!-- Tab1Fragment - Toasts -->
+    <string name="toast_reloaded_fragment_1">Reload Fragment 1</string>
+    <string name="toast_tag_filter_off">Đã tắt lọc theo tag</string>
+    <string name="toast_tag_filter_on">Đang lọc theo: %1$s</string>
+    <string name="toast_task_deleted">Đã xóa task</string>
+    <string name="toast_tag_added">Đã thêm tag</string>
+    <string name="toast_task_added">Task đã được thêm</string>
+    <string name="toast_tag_not_exist">Tag không tồn tại</string>
+    <string name="toast_fill_all_info">Vui lòng nhập đầy đủ thông tin</string>
+
+    <!-- Tab1Fragment - Dialogs -->
+    <string name="dialog_title_delete_task">Xóa Task</string>
+    <string name="dialog_message_delete_task">Bạn có chắc muốn xóa task này không?</string>
+    <string name="dialog_title_add_new_tag">Thêm tag mới</string>
+    <string name="dialog_title_add_new_task">Thêm task mới</string>
+    <string name="dialog_title_calendar">📅 Lịch</string>
+
+    <!-- Tab1Fragment - Search -->
+    <string name="search_hint_tasks">Tìm kiếm công việc…</string>
+
+
+    <!-- Tab2Fragment - Reminder -->
+    <string name="reminder_login_required">Vui lòng đăng nhập để tạo nhắc nhở</string>
+    <string name="reminder_enter_note">Vui lòng nhập nội dung nhắc nhở</string>
+    <string name="reminder_permission_required">Vui lòng cấp quyền đặt báo chính xác</string>
+    <string name="reminder_set_success">⏰ Đã đặt nhắc nhở lúc %1$s</string>
+    <string name="reminder_note_hint">Nhập nội dung nhắc nhở...</string>
+    <string name="reminder_set_button">Đặt nhắc nhở</string>
+
+
+    <!-- Tab3Fragment - Statistics -->
+    <string name="stats_log_error_parse_date">Không thể phân tích ngày tháng: %1$s</string>
+    <string name="stats_filter_display_day">Ngày: %1$s</string>
+    <string name="stats_filter_display_week">Tuần: %1$s - %2$s</string>
+    <string name="stats_filter_display_month">Tháng: %1$s/%2$s</string>
+    <string name="stats_filter_display_all">Đang xem tất cả</string>
+    <string name="stats_search_hint">Tìm kiếm công việc đã hoàn thành...</string>
+
+    <!-- Task Statuses -->
+    <string name="task_status_completed_late">Hoàn thành trễ</string>
+    <string name="task_status_completed_on_time">Hoàn thành đúng hạn</string>
+    <string name="task_status_completed_early">Hoàn thành sớm</string>
+    <string name="task_status_overdue">Trễ hạn</string>
+    <string name="task_status_in_progress">Đang tiến triển</string>
+    <string name="task_status_label">Trạng thái: %1$s</string>
+    <string name="task_no_data">Không có dữ liệu để hiển thị</string>
+
+    <!-- Chart Labels -->
+    <string name="chart_label_in_progress">Tiến triển</string>
+    <string name="chart_label_overdue">Trễ hạn</string>
+    <string name="chart_label_completed_early">HT Sớm</string>
+    <string name="chart_label_completed_on_time">HT Đúng hạn</string>
+    <string name="chart_label_completed_late">HT Trễ</string>
+    <string name="chart_dataset_label">Số lượng công việc</string>
+
+
+    <!-- ... các string đã có từ các Tab trước ... -->
+
+    <!-- Tab4Fragment - Profile -->
+    <string name="profile_default_username">Người dùng</string>
+    <string name="profile_logged_out">Đã đăng xuất!</string>
+    <string name="profile_tasks_completed">Nhiệm vụ hoàn thành: %1$d</string>
+    <string name="profile_notifications_on">Thông báo đã bật</string>
+    <string name="profile_notifications_off">Thông báo đã tắt</string>
+    <string name="profile_edit_button">Chỉnh sửa hồ sơ</string>
+    <string name="profile_logout_button">Đăng xuất</string>
+    <string name="profile_notification_label">Thông báo</string>
+
+    <!-- Log Messages (Optional but good practice) -->
+    <string name="log_permission_denial">Permission Denial: Failed to get permission for URI.</string>
+    <string name="log_error_loading_avatar">Error loading avatar URI.</string>
+
+
+    <!-- Login Screen -->
+    <string name="login_email_required">Vui lòng nhập email!</string>
+    <string name="login_invalid_email">Email không hợp lệ!</string>
+    <string name="login_password_required">Vui lòng nhập mật khẩu!</string>
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="login_failed">Email hoặc mật khẩu không đúng!</string>
+    <string name="login_error">Lỗi đăng nhập: %1$s</string>
+
+
+    <!-- Register Screen -->
+    <string name="register_fullname_required">Vui lòng nhập họ tên!</string>
+    <string name="register_email_required">Vui lòng nhập email!</string>
+    <string name="register_invalid_email">Email không hợp lệ!</string>
+    <string name="register_password_required">Vui lòng nhập mật khẩu!</string>
+    <string name="register_success">Đăng ký thành công!</string>
+    <string name="register_error">Lỗi đăng ký: %1$s</string>
+
+    <!-- Alarm Screen -->
+    <string name="alarm_default_note">Đến giờ rồi!</string>
+    <string name="alarm_stop_button">Dừng báo thức</string>
+
+    <!-- Reset Password Screen -->
+    <string name="reset_fill_all_fields">Vui lòng điền đầy đủ thông tin!</string>
+    <string name="reset_invalid_otp">Mã OTP không hợp lệ!</string>
+    <string name="reset_success">Đặt lại mật khẩu thành công!</string>
+    <string name="reset_button_text">Đặt lại mật khẩu</string>
+    <string name="reset_hint_otp">Nhập mã OTP</string>
+    <string name="reset_hint_new_password">Nhập mật khẩu mới</string>
+
+
+    <!-- Forgot Password -->
+    <string name="forgot_enter_email">Vui lòng nhập email của bạn!</string>
+    <string name="forgot_email_not_found">Không tìm thấy email!</string>
+    <string name="forgot_otp_sent">Mã OTP đã được gửi tới email của bạn: %1$s</string>
+    <string name="forgot_button_send_otp">Gửi mã OTP</string>
+    <string name="forgot_hint_email">Nhập email</string>
+
+    <string name="hint_task_description">Nhập mô tả nhiệm vụ...</string>
+    <string name="task_description">Nội dung mô tả ở đây...</string>
+    <string name="close">Đóng</string>
+    <string name="no_description_toast">Nhiệm vụ này không có mô tả.</string>
+
+    <string name="task_name">Tên nhiệm vụ</string>
+    <string name="tag">Gắn thẻ</string>
+    <string name="description">Mô tả</string>
+
+    <string name="toast_task_name_required">Vui lòng nhập tiêu đề công việc</string>
+    <string name="toast_tag_name_required">Vui lòng chọn hoặc nhập thẻ</string>
+    <string name="toast_due_date_invalid">Ngày hết hạn không thể là một ngày trong quá khứ</string>
+    <string name="toast_due_date_required">Vui lòng chọn ngày hết hạn</string>
+
+
+
+
+
+
+
+    <string-array name="language_list">
+        <item>Tiếng Anh</item>
+        <item>Tiếng Việt</item>
+    </string-array>
+</resources>

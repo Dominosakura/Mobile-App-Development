@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:fitsSystemWindows="true">
+
+    <!-- Hình nền mờ -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="200dp"
+        android:layout_height="150dp"
+        android:src="@drawable/cat_image"
+        android:scaleType="centerCrop"
+        android:alpha="0.5"
+        android:layout_centerInParent="true" />
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="16dp"
+        android:gravity="center_vertical"
+        android:layout_alignParentTop="true">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/task_list_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2E3A59"
+            android:layout_weight="1"/>
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/btnCalendar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/view_calendar"
+            app:srcCompat="@drawable/ic_calendar" />
+    </LinearLayout>
+
+    <!-- Thanh tag -->
+    <HorizontalScrollView
+        android:id="@+id/tagScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/headerLayout"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        android:background="#FFFFFF"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <LinearLayout
+            android:id="@+id/tagContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:dividerPadding="8dp"
+            android:showDividers="middle">
+
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@+id/tagAdd"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_circle_tag"
+                app:srcCompat="@drawable/ic_add"
+                app:tint="#FFFFFF"
+                android:contentDescription="@string/add_tag"
+                android:elevation="4dp"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Thanh Tìm kiếm -->
+    <SearchView
+        android:id="@+id/searchViewTasks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tagScroll"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:queryHint="Tìm công việc..."
+        android:iconifiedByDefault="false" />
+
+    <!-- Danh sách công việc -->
+    <ScrollView
+        android:id="@+id/scrollTask"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/searchViewTasks"
+        android:layout_above="@id/fabAddTask"
+        android:layout_marginTop="8dp"
+        android:paddingStart="16dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp">
+
+        <LinearLayout
+            android:id="@+id/taskContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <!-- Nút thêm task -->
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:id="@+id/fabAddTask"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="20dp"
+        android:background="@drawable/bg_circle_orange"
+        app:srcCompat="@drawable/ic_add"
+        app:tint="#FFFFFF"
+        android:elevation="8dp"
+        android:contentDescription="@string/add_task" />
+
+</RelativeLayout>

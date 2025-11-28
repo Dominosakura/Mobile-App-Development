@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDrark">#00574B</color>
+    <color name="colorAccent">#D81B60</color>
+    <color name="yellow">#FF9800</color>
+    <color name="white">#FFFFFF</color>
+    <color name="navy">#000080</color>
+    <!-- Màu nền chính -->
+    <color name="colorBackground">#F5F5F5</color> <!-- Xám nhạt nền app -->
+    <color name="teal_700">#018786</color>
+
+    <!-- Màu chữ -->
+    <color name="colorPrimaryText">#2E3A59</color> <!-- Xanh đậm trung tính -->
+    <color name="colorTextWhite">#FFFFFF</color>   <!-- Trắng -->
+    <color name="colorSecondaryText">#666666</color>
+
+    <!-- Màu card / ô nhập -->
+    <color name="colorCardBackground">#FFFFFF</color> <!-- Nền card trắng -->
+
+    <!-- Màu nút -->
+    <color name="colorButtonText">#FFFFFF</color>   <!-- Chữ trắng trên nút -->
+    <color name="colorButtonBackground">#4A90E2</color> <!-- Xanh nhạt nổi bật (thay thế trong btn_bg_soft) -->
+
+    <!-- Màu phụ trợ (accent) -->
+    <color name="colorAccent1">#FF9800</color> <!-- Cam nhấn -->
+    <color name="colorDanger">#E53935</color> <!-- Đỏ cảnh báo -->
+</resources>
